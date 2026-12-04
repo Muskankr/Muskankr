@@ -4,377 +4,343 @@
 
 \<p align="center">
 &#x20; \<a href="[https://github.com/Muskankr](https://github.com/Muskankr)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Muskankr&label=Profile%20Views&color=6C63FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Muskankr\&label=Profile%20Views\&color=6C63FF\&style=for-the-badge)" alt="Profile Views" />
+&#x20;   \<img src="[https://komarev.com/ghpvc/?username=Muskankr&style=for-the-badge&color=6C63FF](https://komarev.com/ghpvc/?username=Muskankr\&style=for-the-badge\&color=6C63FF)" alt="Profile Views">
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/Muskankr?tab=followers](https://github.com/Muskankr?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/Muskankr?label=Followers&style=for-the-badge&color=238636&logo=github](https://img.shields.io/github/followers/Muskankr?label=Followers\&style=for-the-badge\&color=238636\&logo=github)" alt="Followers" />
+&#x20;   \<img src="[https://img.shields.io/github/followers/Muskankr?style=for-the-badge&color=238636](https://img.shields.io/github/followers/Muskankr?style=for-the-badge\&color=238636)" alt="Followers">
 &#x20; \</a>
 &#x20; \<a href="[https://github.com/Muskankr?tab=repositories](https://github.com/Muskankr?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/github/stars/Muskankr?label=GitHub%20Stars&style=for-the-badge&color=F5C518&logo=github](https://img.shields.io/github/stars/Muskankr?label=GitHub%20Stars\&style=for-the-badge\&color=F5C518\&logo=github)" alt="GitHub Stars" />
+&#x20;   \<img src="[https://img.shields.io/github/stars/Muskankr?style=for-the-badge&color=F5C518](https://img.shields.io/github/stars/Muskankr?style=for-the-badge\&color=F5C518)" alt="GitHub Stars">
 &#x20; \</a>
 \</p>
 
 \<p align="center">
-&#x20; \<a href="[https://www.linkedin.com/in/muskan-kumari-76361b378](https://www.linkedin.com/in/muskan-kumari-76361b378)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:mkr803967\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square\&logo=gmail)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/Muskankr](https://github.com/Muskankr)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Muskankr-181717?style=flat-square&logo=github](https://img.shields.io/badge/GitHub-Muskankr-181717?style=flat-square\&logo=github)" />
-&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/muskan-kumari-76361b378](https://www.linkedin.com/in/muskan-kumari-76361b378)">LinkedIn\</a> •
+&#x20; \<a href="mailto\:mkr803967\@gmail.com">Email\</a> •
+&#x20; \<a href="[https://beyond-the-interface-psi.vercel.app/](https://beyond-the-interface-psi.vercel.app/)">Portfolio\</a> •
+&#x20; \<a href="[https://github.com/Muskankr](https://github.com/Muskankr)">GitHub\</a>
 \</p>
 
-\<p align="center">   I build \<b>AI-powered applications and full-stack products\</b> focused on solving practical problems through technology.   \<br/>   Exploring Full Stack Development, Artificial Intelligence, Machine Learning, and Software Engineering. \</p>
-
-\<p align="center">     💻 \<a href="[https://github.com/Muskankr?tab=repositories](https://github.com/Muskankr?tab=repositories)">\<b>Explore My Repositories\</b>\</a> \</p>
+\<p align="center">
+&#x20; Building AI-powered applications and full-stack products that solve practical problems.
+&#x20; \<br>
+&#x20; Exploring Artificial Intelligence, Machine Learning and Software Engineering.
+\</p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 B.Tech Computer Science & Engineering (AI & ML), UIET, MDU Rohtak.
-- 💻 Building AI-powered full-stack applications and web platforms.
-- 🌍 Open Source Contributor — NSOC'26, GSSOC'26 and SSOC'26.
-- 🏆 **Rank #8 among 1,000+ contributors** in NSOC'26.
+- 🎓 B.Tech CSE (AI & ML), UIET, MDU Rohtak.
+- 💻 Interested in Full Stack Development and AI-powered products.
+- 🏆 **NSOC'26 Rank #8** among 1,000+ contributors.
+- 🌍 502 PRs merged during NSOC'26.
 - 👩‍💻 Project Admin — ECSOC'26.
 - ⭐ GeeksforGeeks Campus Mantri.
 - 🏆 IBM Z Datathon 2026 APAC — Winning Team, Infinityhacks.
 - 🌐 Google Student Ambassador — 2026 Cohort 2.
-- 🧠 Exploring AI/ML, NLP, Computer Vision and modern web technologies.
-- 📚 Practicing Data Structures & Algorithms.
 
----
+## 🏆 Achievements
 
-## 🏆 Achievements & Recognition
+\<p align="center">   \<img src="[https://img.shields.io/badge/NSOC](https://img.shields.io/badge/NSOC)'26-Rank%20%238-6C63FF?style=for-the-badge">   \<img src="[https://img.shields.io/badge/NSOC](https://img.shields.io/badge/NSOC)'26-502%20PRs-238636?style=for-the-badge">   \<img src="[https://img.shields.io/badge/IBM%20Z%20Datathon-Winning%20Team-F5C518?style=for-the-badge](https://img.shields.io/badge/IBM%20Z%20Datathon-Winning%20Team-F5C518?style=for-the-badge)"> \</p>
 
-| Achievement                  | Recognition                       |
-| :--------------------------- | :-------------------------------- |
-| 🥇 NSOC'26                   | Rank #8 among 1,000+ contributors |
-| 🌍 Open Source               | 502 PRs merged during NSOC'26     |
-| 👩‍💻 ECSOC'26               | Project Admin                     |
-| 🏆 IBM Z Datathon 2026 APAC  | Winning Team — Infinityhacks      |
-| ⭐ GeeksforGeeks              | Campus Mantri                     |
-| 🌍 GSSOC'26                  | Contributor                       |
-| 🌍 SSOC'26                   | Contributor                       |
-| 🌐 Google Student Ambassador | 2026 Cohort 2                     |
+| Program                   | Role / Recognition           |
+| :------------------------ | :--------------------------- |
+| NSOC'26                   | Rank #8, 502 merged PRs      |
+| ECSOC'26                  | Project Admin                |
+| GSSOC'26 & SSOC'26        | Contributor                  |
+| IBM Z Datathon 2026 APAC  | Winning Team — Infinityhacks |
+| Google Student Ambassador | 2026 Cohort 2                |
+| GeeksforGeeks             | Campus Mantri                |
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Languages
+**Languages**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,ts](https://skillicons.dev/icons?i=python,cpp,c,js,ts)" alt="Languages"> \</p>
+
+**Frontend**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" alt="Frontend"> \</p>
+
+**Backend & Databases**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django,mongodb,mysql,sqlite,supabase,appwrite](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django,mongodb,mysql,sqlite,supabase,appwrite)" alt="Backend and databases"> \</p>
+
+**AI / ML & Tools**
 
 \<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,ts](https://skillicons.dev/icons?i=python,cpp,c,js,ts)" />
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn,git,github,vscode,postman,jupyter,vercel,netlify,render](https://skillicons.dev/icons?i=pytorch,sklearn,git,github,vscode,postman,jupyter,vercel,netlify,render)" alt="AI and development tools">
 \</p>
-
-### Frontend
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind)" /> \</p>
-
-### Backend & APIs
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi,django)" /> \</p>
-
-### Databases
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,appwrite](https://skillicons.dev/icons?i=mongodb,mysql,sqlite,supabase,appwrite)" /> \</p>
-
-### AI / Machine Learning
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=pytorch,sklearn](https://skillicons.dev/icons?i=pytorch,sklearn)" /> \</p>
 
 `NumPy` `Pandas` `Matplotlib` `OpenCV` `NLP` `Computer Vision` `Transformers`
 
-### Tools & Platforms
+---
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,vercel,netlify,render](https://skillicons.dev/icons?i=git,github,vscode,postman,jupyter,vercel,netlify,render)" />
+## 🚀 Featured Projects
+
+\<p align="center">
+&#x20; \<b>A selection of projects focused on full-stack engineering, AI applications and product development.\</b>
 \</p>
 
----
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-# 🚀 Featured Projects
+\<h3>🌉 SkillBridge\</h3>
+\<strong>Developer Career Platform\</strong>
 
-A selection of applications and engineering projects I've built, exploring full-stack development, AI-powered workflows, document intelligence and user-focused product design.
+A platform helping students build and showcase their developer identity.
 
-\<p align="center">   \<a href="[https://beyond-the-interface-psi.vercel.app/](https://beyond-the-interface-psi.vercel.app/)">     \<img src="[https://img.shields.io/badge/Explore_My_Portfolio-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Explore_My_Portfolio-6C63FF?style=for-the-badge\&logo=vercel)" />   \</a>   \<a href="[https://github.com/Muskankr?tab=repositories](https://github.com/Muskankr?tab=repositories)">     \<img src="[https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+- Developer profiles and portfolios
+- GitHub insights and achievements
+- Career score and gamification
 
-### 🌉 1. SkillBridge — Developer Career Platform
+\<strong>Tech:\</strong> Next.js · TypeScript · Supabase
 
-A full-stack platform designed to help students build, track and showcase their professional developer identity.
+\<a href="[https://skillbridge-zeta-ten.vercel.app/](https://skillbridge-zeta-ten.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/SkillBridge](https://github.com/Muskankr/SkillBridge)">Source Code\</a>
 
-**Key Features**
+\</td>
+\<td width="50%" valign="top">
 
-- Developer profiles and shareable portfolios.
-- GitHub integration and repository insights.
-- Career score and profile completion.
-- Achievements and certificates.
-- XP-based gamification and daily challenges.
-- Responsive developer dashboard.
+\<h3>🛡️ FormGuard AI\</h3> \<strong>Intelligent Document Auditing\</strong>
 
-**Tech Stack:** `Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase`
+An AI-assisted platform for identifying missing information and inconsistencies across documents.
 
-🌐 [Live Demo](https://skillbridge-zeta-ten.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/SkillBridge)
+- PDF extraction and OCR
+- Cross-document verification
+- Application readiness scoring
 
----
+\<strong>Tech:\</strong> Next.js · Python · FastAPI
 
-### 🛡️ 2. FormGuard AI — Intelligent Document Auditing
+\<a href="[https://formguard-ai-gamma.vercel.app/](https://formguard-ai-gamma.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/formguard-ai](https://github.com/Muskankr/formguard-ai)">Source Code\</a>
 
-An AI-assisted document verification platform designed to identify missing information and inconsistencies across application documents.
+\</td>
+\</tr>
 
-**Key Features**
+\<tr>
+\<td width="50%" valign="top">
 
-- Cross-document consistency verification.
-- PDF text extraction and OCR.
-- Field matching and validation.
-- Explainable application readiness scoring.
-- Document audit workflows.
+\<h3>🔮 EchoVault\</h3>
+\<strong>Creative Web Experience\</strong>
 
-**Tech Stack:** `Next.js` `TypeScript` `Python` `FastAPI` `PyMuPDF` `OCR`
+A visually engaging web application showcasing modern frontend development and interactive design.
 
-🌐 [Live Demo](https://formguard-ai-gamma.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/formguard-ai)
+- Modern interface
+- Interactive user experience
+- Visual-first design
 
----
-### 🔮 3. EchoVault — Creative Web Experience
+\<strong>Tech:\</strong> React · JavaScript · TypeScript · CSS
 
-A creative web application showcasing interface design, interactive user experiences and modern frontend development.
+\<a href="[https://echo-vault-theta-nine.vercel.app/](https://echo-vault-theta-nine.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/EchoVault](https://github.com/Muskankr/EchoVault)">Source Code\</a>
 
-**Project Highlights**
+\</td> \<td width="50%" valign="top">
 
-- Visually engaging interface.
-- Modern web design.
-- Interactive user experience.
-- Focus on frontend presentation and usability.
+\<h3>🚀 CampusFlow AI\</h3> \<strong>Verified Opportunity Intelligence\</strong>
 
-**Tech Stack:** `React` `JavaScript` `TypeScript` `CSS`
+A student-focused platform for discovering and evaluating opportunities.
 
-🌐 [Live Demo](https://echo-vault-theta-nine.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/EchoVault)
+- Opportunity discovery
+- Structured information
+- Verification-oriented workflows
 
+\<strong>Tech:\</strong> Next.js · TypeScript · Python · FastAPI
 
----
+\<a href="[https://github.com/Muskankr/campusflow-ai](https://github.com/Muskankr/campusflow-ai)">Source Code\</a>
 
-### 🚀 4. CampusFlow AI — Verified Opportunity Intelligence
+\</td>
+\</tr>
 
-An opportunity intelligence platform designed to help students discover and evaluate relevant opportunities.
+\<tr>
+\<td width="50%" valign="top">
 
-**Key Features**
+\<h3>🔎 TruthLens\</h3>
+\<strong>Evidence-Aware AI Investigation\</strong>
 
-- Opportunity discovery workflows.
-- Structured opportunity information.
-- Verification-oriented platform design.
-- Student-focused interface.
+A platform focused on document analysis, evidence retrieval and conflicting claims.
 
-**Tech Stack:** `Next.js` `TypeScript` `Python` `FastAPI`
+- Document analysis
+- Evidence-based question answering
+- Claim investigation workflows
 
-💻 [GitHub Repository](https://github.com/Muskankr/campusflow-ai)
+\<strong>Tech:\</strong> Python · FastAPI · NLP · Semantic Search
 
----
+\<a href="[https://truthlens-psi-weld.vercel.app/](https://truthlens-psi-weld.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/Truthlens](https://github.com/Muskankr/Truthlens)">Source Code\</a>
 
-### 🔎 5. TruthLens — Evidence-Aware AI Investigation
+\</td>
+\<td width="50%" valign="top">
 
-An AI-powered investigation platform focused on document analysis, evidence retrieval and identifying conflicting claims.
+\<h3>🧠 VerityAI\</h3>
+\<strong>PDF Claim Verification\</strong>
 
-**Key Features**
+A FastAPI-based project for PDF claim verification.
 
-- Document upload and analysis.
-- Evidence-based question answering.
-- Supporting evidence retrieval.
-- Conflicting claim identification.
-- Investigation workflows.
+- PDF-focused verification
+- Python backend
+- Automated Pytest coverage
 
-**Tech Stack:** `Python` `FastAPI` `NLP` `Semantic Search`
+\<strong>Tech:\</strong> Python · FastAPI · Pytest
 
-🌐 [Live Demo](https://truthlens-psi-weld.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/Truthlens)
+\<a href="[https://github.com/Muskankr/VerityAI](https://github.com/Muskankr/VerityAI)">Source Code\</a>
 
----
+\</td>
+\</tr>
 
-### ♻️ 6. ReLoop — Campus Circular Economy
+\<tr>
+\<td width="50%" valign="top">
 
-A campus-oriented platform encouraging students to reuse, exchange and borrow resources through a shared marketplace.
+\<h3>♻️ ReLoop\</h3>
+\<strong>Campus Circular Economy\</strong>
 
-**Key Features**
+A campus marketplace encouraging students to reuse, exchange and borrow resources.
 
-- Campus item discovery.
-- Resource listings and categories.
-- Borrowing and exchange workflows.
-- Request management.
-- Database-backed application workflows.
+- Resource listings
+- Borrowing and exchange workflows
+- Request management
 
-**Tech Stack:** `React` `TypeScript` `Appwrite` `TablesDB`
+\<strong>Tech:\</strong> React · TypeScript · Appwrite
 
-🌐 [Live Demo](https://re-loop-khaki.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/ReLoop)
+\<a href="[https://re-loop-khaki.vercel.app/](https://re-loop-khaki.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/ReLoop](https://github.com/Muskankr/ReLoop)">Source Code\</a>
 
----
+\</td>
+\<td width="50%" valign="top">
 
-### 💙 7. CareCircle — Connected Elderly Care
+\<h3>💙 CareCircle\</h3>
+\<strong>Connected Elderly Care\</strong>
 
-A digital care coordination platform designed to connect elderly users, family members and caregivers.
+A digital care coordination experience connecting families and caregivers.
 
-**Key Features**
+- Medication management
+- Appointment coordination
+- Caregiver collaboration
 
-- Role-based user experiences.
-- Medication management.
-- Appointment coordination.
-- Family and caregiver collaboration.
-- Accessible user interface.
+\<strong>Tech:\</strong> Next.js · React · TypeScript
 
-**Tech Stack:** `Next.js` `React` `TypeScript`
+\<a href="[https://carecircle-elderly-care.vercel.app/](https://carecircle-elderly-care.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/carecircle-elderly-care](https://github.com/Muskankr/carecircle-elderly-care)">Source Code\</a>
 
-🌐 [Live Demo](https://carecircle-elderly-care.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/carecircle-elderly-care)
+\</td>
+\</tr>
 
----
+\<tr>
+\<td width="50%" valign="top">
 
-### 🎉 8. Utsav AI — AI-Powered Celebration Experience
+\<h3>🎉 Utsav AI\</h3>
+\<strong>AI-Powered Celebration Experience\</strong>
 
-An AI-powered celebration and event-planning experience focused on creating engaging, personalized user journeys.
+A celebration and event-planning experience with an interactive, visual-first interface.
 
-**Project Highlights**
+- Celebration-focused experience
+- AI-oriented product concept
+- Interactive design
 
-- Celebration-focused digital experience.
-- AI-oriented product concept.
-- Interactive user interface.
-- Visual-first product design.
+\<strong>Tech:\</strong> React · Next.js · TypeScript
 
-**Tech Stack:** `React` `Next.js` `TypeScript` `AI Integration`
+\<a href="[https://utsav-ai-nine.vercel.app/](https://utsav-ai-nine.vercel.app/)">Live Demo\</a> · \<a href="[https://github.com/Muskankr/Utsav-AI](https://github.com/Muskankr/Utsav-AI)">Source Code\</a>
 
-🌐 [Live Demo](https://utsav-ai-nine.vercel.app/) · 💻 [GitHub Repository](https://github.com/Muskankr/Utsav-AI)
+\</td>
+\<td width="50%" valign="top">
 
----
+\<h3>🧠 StudyPath\</h3>
+\<strong>Adaptive Learning Platform\</strong>
 
-### 🧠 9. VerityAI — PDF Claim Verification System
+An educational platform exploring personalized learning and progress tracking.
 
-A document verification project built around analyzing PDF-based claims through a structured verification workflow.
+- Learning assessments
+- Study recommendations
+- Progress monitoring
 
-**Project Highlights**
+\<strong>Tech:\</strong> React · TypeScript · AI Integration
 
-- PDF-focused claim verification.
-- Python backend powered by FastAPI.
-- Automated testing with Pytest.
-- Structured backend architecture.
+\<a href="[https://study-path-lemon.vercel.app/](https://study-path-lemon.vercel.app/)">Live Demo\</a> · \<a href="REPLACE_WITH_STUDYPATH_GITHUB_URL">Source Code\</a>
 
-**Tech Stack:** `Python` `FastAPI` `PDF Processing` `Pytest`
+\</td>
+\</tr>
 
-💻 [GitHub Repository](https://github.com/Muskankr/VerityAI)
+\<tr>
+\<td width="50%" valign="top">
 
----
-
-### 🧠 10. StudyPath — Adaptive Learning Platform
-
-An educational platform designed to support personalized learning through assessments, progress tracking and adaptive study paths.
-
-**Key Features**
-
-- Learning assessments.
-- Personalized study recommendations.
-- Performance tracking.
-- Weak-topic identification.
-- Learning progress monitoring.
-
-**Tech Stack:** `React` `TypeScript` `AI Integration`
-
-🌐 [Live Demo](https://study-path-lemon.vercel.app/) · 💻 [GitHub Repository](REPLACE_WITH_STUDYPATH_GITHUB_URL)
-
----
-
-### 💬 11. SparkTalk — AI-Assisted Communication
+\<h3>💬 SparkTalk\</h3>
+\<strong>Communication Experience\</strong>
 
 A communication-oriented application exploring interactive conversations and contextual assistance.
 
-**Tech Stack:** `React` `JavaScript` `Web Development`
+\<strong>Tech:\</strong> React · JavaScript
 
-🌐 [Live Demo](https://spark-talk-two.vercel.app/)
+\<a href="[https://spark-talk-two.vercel.app/](https://spark-talk-two.vercel.app/)">Live Demo\</a>
 
----
+\</td>
+\<td width="50%" valign="top">
 
-### 📁 12. LazyDesk — Smart File Organization
+\<h3>📁 LazyDesk\</h3>
+\<strong>Smart File Organization\</strong>
 
-A local-first file organization workspace designed to simplify file management through transparent categorization suggestions.
+A local-first workspace for file organization and categorization suggestions.
 
-**Key Features**
+- Metadata-based categorization
+- Duplicate candidate identification
+- CSV export
 
-- File organization interface.
-- Metadata-based categorization.
-- Smart organization suggestions.
-- Duplicate candidate identification.
-- CSV export functionality.
+\<strong>Tech:\</strong> JavaScript · HTML · CSS · Transformers.js
 
-**Tech Stack:** `JavaScript` `HTML` `CSS` `Transformers.js`
+\<a href="[https://lazydesk-swart.vercel.app/](https://lazydesk-swart.vercel.app/)">Live Demo\</a>
 
-🌐 [Live Demo](https://lazydesk-swart.vercel.app/)
+\</td> \</tr> \</table>
 
 ---
 
 ## 🌍 Open Source Journey
 
-### 🏆 NSOC'26 — Open Source Contributor
-
-- Rank #8 among 1,000+ contributors.
-- 502 merged pull requests during the program.
-- Collaborative development across repositories.
-
-### 👩‍💻 ECSOC'26 — Project Admin
-
-- Repository and project administration.
-- Contributor coordination.
-- Issue and development management.
-
-### 🌍 GSSOC'26 & SSOC'26
-
-- Open-source development and collaboration.
-- Working with Git-based development workflows.
-- Continuous improvement through community contributions.
-
----
-
-## 🔬 Additional Engineering Projects
-
-| Project                  | Description                      | Links                                                          |
-| :----------------------- | :------------------------------- | :------------------------------------------------------------- |
-| **OpenSourceMate**       | Open-source contribution tooling | [Repository](https://github.com/Muskankr/OpenSourceMate)       |
-
+- 🏆 **NSOC'26:** Rank #8, 502 merged pull requests.
+- 👩‍💻 **ECSOC'26:** Project Admin.
+- 🌍 **GSSOC'26 & SSOC'26:** Open-source contributor.
+- 🔧 Experience with Git, GitHub workflows, collaboration and community-driven development.
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">   \<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Muskankr&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Muskankr\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Muskankr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskankr\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Muskankr&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Muskankr\&theme=tokyonight\&hide_border=true)" alt="Contribution Streak" /> \</p>
-
----
-
-## 🐍 Contribution Activity
-
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Muskankr/Muskankr/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Muskankr/Muskankr/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
-
----
-
-## 🎯 Current Focus
-
-- 🚀 Building production-quality full-stack applications.
-- 🤖 Exploring AI, ML, NLP and Computer Vision.
-- 🧩 Strengthening Data Structures & Algorithms.
-- 🌍 Contributing to open-source communities.
-- ☁️ Learning scalable backend architecture and deployment.
-- 💼 Preparing for Software Engineering internships.
-
----
-
-## 🌐 Let's Connect
-
-\<p align="center">   \<a href="[https://www.linkedin.com/in/muskan-kumari-76361b378](https://www.linkedin.com/in/muskan-kumari-76361b378)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:mkr803967\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />   \</a>   \<a href="[https://github.com/Muskankr](https://github.com/Muskankr)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://beyond-the-interface-psi.vercel.app/](https://beyond-the-interface-psi.vercel.app/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=vercel)" />   \</a> \</p>
-
----
-
-## 💡 Developer Philosophy
-
-\<p align="center">   \<b>Build. Learn. Contribute. Improve. Repeat. 🚀\</b>   \<br/>\<br/>   Every project is an opportunity to solve a problem, explore an idea and become a better engineer.   \<br/>\<br/>   ⭐ If you find my work useful, consider giving my repositories a star! \</p>
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Muskankr&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Muskankr\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Muskankr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskankr\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages">
+\</p>
 
 \<p align="center">
-&#x20; \<b>Thanks for visiting my GitHub profile!\</b>
-&#x20; \<br/>
-&#x20; 👩‍💻 Building, learning and growing every day.
+&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Muskankr&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Muskankr\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak">
+\</p>
+
+---
+
+## 🎯 Currently Focusing On
+
+- Building production-quality full-stack applications.
+- Exploring AI, ML, NLP and Computer Vision.
+- Strengthening Data Structures & Algorithms.
+- Contributing to open-source communities.
+- Learning scalable backend architecture and deployment.
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/muskan-kumari-76361b378](https://www.linkedin.com/in/muskan-kumari-76361b378)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)">
+&#x20; \</a>
+&#x20; \<a href="mailto\:mkr803967\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Muskankr](https://github.com/Muskankr)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)">
+&#x20; \</a>
+&#x20; \<a href="[https://beyond-the-interface-psi.vercel.app/](https://beyond-the-interface-psi.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge\&logo=vercel)">
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>Build. Learn. Contribute. Improve. Repeat. 🚀\</b>
+&#x20; \<br>
+&#x20; Thanks for visiting my GitHub profile!
 \</p>
