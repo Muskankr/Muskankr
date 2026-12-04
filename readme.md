@@ -24,9 +24,6 @@
   <a href="mailto:mkr803967@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail" alt="Email">
   </a>
-  <a href="https://beyond-the-interface-psi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=flat-square&logo=vercel" alt="Portfolio">
-  </a>
 </p>
 
 <p align="center">
@@ -37,8 +34,7 @@
 
 <p align="center">
   💻 <b><a href="https://github.com/Muskankr?tab=repositories">Explore My Repositories</a></b>
-  &nbsp; • &nbsp;
-  🌐 <b><a href="https://beyond-the-interface-psi.vercel.app/">Explore My Portfolio</a></b>
+
 </p>
 
 ---
@@ -121,9 +117,7 @@
 I enjoy building practical software products that combine thoughtful user experiences, full-stack engineering and intelligent technologies.
 
 <p align="center">
-  <a href="https://beyond-the-interface-psi.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-6C63FF?style=for-the-badge&logo=vercel" alt="Portfolio">
-  </a>
+  
   <a href="https://github.com/Muskankr?tab=repositories">
     <img src="https://img.shields.io/badge/All_Repositories-181717?style=for-the-badge&logo=github" alt="Repositories">
   </a>
@@ -444,7 +438,7 @@ A local-first file organization workspace designed to simplify file management t
 | Project | Description | Links |
 |:---|:---|:---|
 | **OpenSourceMate** | Open-source contribution tooling | [GitHub Repository](https://github.com/Muskankr/OpenSourceMate) |
-| **Beyond the Interface** | Personal developer portfolio | [Live Portfolio](https://beyond-the-interface-psi.vercel.app/) |
+
 
 ---
 
@@ -515,9 +509,6 @@ I'm always interested in learning, building meaningful products, collaborating o
   </a>
   <a href="https://github.com/Muskankr">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub">
-  </a>
-  <a href="https://beyond-the-interface-psi.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel" alt="Portfolio">
   </a>
 </p>
 
