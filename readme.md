@@ -1,6 +1,13 @@
 # 👋 Hi, I'm Muskan Kumari
 
-### B.Tech CSE (AI & ML) Student | Full Stack Developer | Open Source Contributor
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=8B83FF&center=true&vCenter=true&width=950&lines=B.Tech+CSE+%28AI+%26+ML%29+Student;Full+Stack+Developer;Open+Source+Contributor"
+      alt="B.Tech CSE (AI & ML) Student | Full Stack Developer | Open Source Contributor"
+    />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/Muskankr">
