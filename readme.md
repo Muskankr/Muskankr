@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Muskan Kumari
 
 
+
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
@@ -9,6 +10,7 @@
     />
   </a>
 </p>
+
 
 <p align="center">
   <a href="https://github.com/Muskankr">
@@ -22,6 +24,7 @@
   </a>
 </p>
 
+
 <p align="center">
   <a href="https://github.com/Muskankr">
     <img src="https://img.shields.io/badge/GitHub-Muskankr-181717?style=flat-square&logo=github" alt="GitHub">
@@ -33,6 +36,7 @@
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail" alt="Email">
   </a>
 </p>
+
 
 <p align="center">
   I build <b>AI-powered applications and full-stack products</b> focused on solving practical problems through technology.
