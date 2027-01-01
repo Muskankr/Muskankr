@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Muskan Kumari
 
 
-
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img
@@ -334,6 +333,7 @@ An AI-powered celebration and event-planning experience focused on creating enga
 <li>Interactive user interface</li>
 <li>Visual-first product design</li>
 </ul>
+
 
 <b>Tech Stack:</b><br>
 <code>React</code> <code>Next.js</code> <code>TypeScript</code> <code>AI Integration</code>
